@@ -1,0 +1,12 @@
+<settings>
+  <!-- Both are editable from Garmin Connect (or Garmin Express) without a
+       rebuild. The base URL defaults to the production dashboard; the API key
+       is minted per-family (scripts/make-device-token.js or the parent
+       settings UI) and pasted in here. -->
+  <setting propertyKey="@Properties.baseUrl" title="@Strings.SettingBaseUrl">
+    <settingConfig type="alphaNumeric" />
+  </setting>
+  <setting propertyKey="@Properties.apiKey" title="@Strings.SettingApiKey">
+    <settingConfig type="alphaNumeric" />
+  </setting>
+</settings>

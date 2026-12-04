@@ -1,0 +1,5 @@
+<strings>
+  <string id="AppName">FamDash</string>
+  <string id="SettingBaseUrl">Dashboard URL</string>
+  <string id="SettingApiKey">Device API key</string>
+</strings>

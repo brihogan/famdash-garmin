@@ -1,0 +1,7 @@
+<properties>
+  <!-- Production defaults. Override from Garmin Connect -> FamDash -> Settings;
+       see resources/settings/settings.xml. The read endpoint path is fixed at
+       <baseUrl>/api/device/dashboard. -->
+  <property id="baseUrl" type="string">https://dash.straychips.com</property>
+  <property id="apiKey" type="string"></property>
+</properties>
